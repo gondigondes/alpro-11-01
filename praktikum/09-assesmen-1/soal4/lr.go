@@ -24,7 +24,7 @@ func main() {
 
 			digitKanan = digit
 			temp /= 10
-		}
+		}3
 
 		prima := true
 		if jumlahDigit < 2 {

@@ -26,7 +26,7 @@ func main() {
 		return
 	}
 
-	fmt.Println("Login berhasil!")
+	fmt.Println("Login berhasil, selamat datang di atm!")
 
 	pilihan := 0
 	for pilihan != 3 {
@@ -44,12 +44,11 @@ func main() {
 			fmt.Print("Masukkan jumlah uang yang ingin ditarik: Rp ")
 			fmt.Scan(&jumlah)
 
-			if jumlah <= saldo {
-				saldo -= jumlah
-				fmt.Println("Anda berhasil menarik uang sebesar Rp", jumlah)
-				fmt.Println("Saldo tersisa: Rp", saldo)
-			} else {
+			if jumlah > saldo {
 				fmt.Println("Saldo tidak mencukupi.")
+			} else {
+				saldo -= jumlah
+				fmt.Println("Penarikan berhasil. Saldo Anda sekarang: Rp", saldo)
 			}
 		} else if pilihan == 3 {
 			fmt.Println("Keluar dari sistem. Terima kasih!")
